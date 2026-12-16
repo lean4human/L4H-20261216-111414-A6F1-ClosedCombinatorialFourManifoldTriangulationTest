@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "空列表有确定否定结果而非任意输出",
+      "clause": "algorithm",
+      "conclusion": "给出任意复形成为四流形的判定性",
+      "definitions": "直接判定闭性谓词，无流形前置承诺",
+      "dependencies": "先验低维流形再应用三球识别定理",
+      "hypotheses": "输入只是有限的自然数二层列表",
+      "nonvacuity": "标准边界和单面分别可验真与假",
+      "quantifiers": "判定程序须对每个复形编码都停机",
+      "scope_and_credit": "讨论中由低维算法推出的新判定结论",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "冗余真子面不合纯极大面列表规范",
+      "clause": "complex",
+      "conclusion": "全部有限抽象复形均有此种标号",
+      "definitions": "两层有限集去重且忽略列表次序",
+      "dependencies": "列表到有限集映射可用有限比较实现",
+      "hypotheses": "按极大面给出全体面及其向下闭包",
+      "nonvacuity": "任意有限顶点集可单射到自然数",
+      "quantifiers": "外表遍历各极大面，内表列出顶点",
+      "scope_and_credit": "保持原题复形输入而不预设局部流形",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "四点或六点极大面均被直接拒绝",
+      "clause": "dimension",
+      "conclusion": "有限计数即可排除混合维数的复形",
+      "definitions": "五个顶点张成维数恰为四的单形",
+      "dependencies": "纯性是组合流形链接判据的组成部分",
+      "hypotheses": "另要求非空，排除全称条件空真",
+      "nonvacuity": "六点集每次删一点得到纯四维边界",
+      "quantifiers": "所有极大面必须同时有五个不同顶点",
+      "scope_and_credit": "原文四维限制可用有限预检恢复",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "单个五点面给出的点链接是实心四面体",
+      "clause": "criterion",
+      "conclusion": "所有链接都是三球面恰刻画闭四流形",
+      "definitions": "滤出含点的面后删点得到链接极大面",
+      "dependencies": "递降检验链接流形后再用三维识别算法",
+      "hypotheses": "非空纯四维时所有链接均为纯三维",
+      "nonvacuity": "标准四球的点链接均为五点集边界",
+      "quantifiers": "每一个出现过的点均需通过链接测试",
+      "scope_and_credit": "文献定义和注记提供书面推导依据",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b60eb1f94033436290a8167adb1e0afa11053f4ac52188257be02c9e2d063552",
+  "repository": "lean4human/L4H-20261216-111414-A6F1-ClosedCombinatorialFourManifoldTriangulationTest",
+  "reviewer_operation": "site-review-7Vu7GC_VLzmMkT2UsufDN3ZbKTmi529fjGi1foed1-E",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "核对原文从三球面识别推出的四流形检验。这里接受任意有限极大面列表，先验空与维数，逐点提取三维链接并检验是球面。判据直接可计算，对无效流形也要正确拒绝。 这里明确沿用无边界约定，验球面链接即可。",
+  "source_digest": "080cda36bf724173902d4c32b58e6980a8edcea12d2e70015abe96b08b7aa64b",
+  "target_id": "proposition"
+}
