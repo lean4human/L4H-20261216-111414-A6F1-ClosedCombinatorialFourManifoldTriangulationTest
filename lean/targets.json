@@ -9,5 +9,36 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-111414-A6F1-ClosedCombinatorialFourManifoldTriangulationTest",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "045592652a0b16ea505fab5708e953308b760cf7287bcde2d6cb39b56156b2f9",
+      "source": {
+        "revision": "8aa044352efbd6ab28d8d6243919eb70c2884ccb",
+        "path": "README.md",
+        "sha256": "080cda36bf724173902d4c32b58e6980a8edcea12d2e70015abe96b08b7aa64b",
+        "authors": [
+          "Open Problem Garden (rybu)",
+          "Stefan Friedl",
+          "Tobias Hirsch",
+          "Marc Kegel"
+        ],
+        "locator": "Open Problem Garden, node 37161, Discussion, testing four-manifold triangulations",
+        "prior_credit": "The Garden does not specify a boundary convention. This is the closed case of its test. Friedl, Hirsch and Kegel also allow ball links for manifolds with boundary."
+      },
+      "reading": {
+        "en": {
+          "statement": "It is decidable whether a finite simplicial complex given by its facets triangulates a closed combinatorial four-manifold.",
+          "title": "Recognizing closed combinatorial four-manifold triangulations",
+          "value": "The input promise for four-sphere recognition is itself decidable."
+        },
+        "zh": {
+          "statement": "给定有限单纯复形的极大单形，可以判定它是否剖分了一个闭组合四维流形。",
+          "title": "闭组合四维流形三角剖分的判定",
+          "value": "四球面识别的输入条件本身可以判定。"
+        }
+      }
+    }
+  }
 }
